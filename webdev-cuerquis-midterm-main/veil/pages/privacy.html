@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Veil: a privacy-first social network prototype."><title>Privacy centre · Veil</title>
+<link rel="icon" href="../assets/img/logo.svg"><link rel="stylesheet" href="../src/css/style.css"></head>
+<body data-page="privacy" data-root="../"><header id="nav"></header>
+<main class="">
+<h1>Privacy centre</h1><p class="lead">You are in control of everything Veil stores.</p>
+<div class="card"><h2>What is stored</h2><p>Your profile, a salted password hash, your posts and likes, on the Veil server. A login token stays in this browser tab. No cookies or analytics.</p></div>
+<div class="card row"><div><b>Auto-delete my posts after 7 days</b><br><small>Applied each time you open the feed.</small></div><input id="auto" type="checkbox" style="width:auto" aria-label="Auto-delete posts"></div>
+<div class="card row"><div><b>Download my data</b><br><small>A JSON file of your profile and posts.</small></div><button id="export" class="btn sec">Export</button></div>
+<div class="card row"><div><b>Erase my account</b><br><small>Removes your account, posts and likes from the server.</small></div><button id="erase" class="btn bad">Erase</button></div>
+</main><footer id="foot"></footer><script src="../src/js/main.js"></script></body></html>
